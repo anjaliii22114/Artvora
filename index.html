@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artvora | Beginner's Guide to Art and Creativity</title>
+<meta name="description" content="Artvora is a free, beginner-friendly guide to painting, drawing, pottery and digital art, with practical tips, material advice and in-depth articles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#231b2e;--muted:#5f566b;--bg:#fbf7f2;--card:#fff;--accent:#c2492d;--deep:#33234d;--line:#eadfd3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.25}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+.wrap{width:min(1100px,100% - 32px);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(251,247,242,.95);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:14px 0}
+.logo{font:800 1.6rem 'Playfair Display',Georgia,serif;color:var(--deep);text-decoration:none}
+.logo span{color:var(--accent)}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;margin-right:18px}
+nav a:hover{color:var(--accent)}
+.hero{background:linear-gradient(rgba(35,20,55,.72),rgba(35,20,55,.62)),#33234d url('https://images.pexels.com/photos/2900935/pexels-photo-2900935.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover;color:#fff;padding:120px 0;text-align:center}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);max-width:820px;margin:0 auto 18px}
+.hero p{max-width:640px;margin:0 auto 30px;font-size:1.1rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 30px;border-radius:40px;text-decoration:none;font-weight:600}
+section{padding:72px 0}
+.head{text-align:center;max-width:700px;margin:0 auto 42px}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);color:var(--deep);margin-bottom:12px}
+.head p{color:var(--muted)}
+.grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(51,35,77,.12)}
+.card img{width:100%;height:200px;object-fit:cover;background:#e8dccd}
+.card div{padding:22px}
+h3{font-size:1.3rem;margin-bottom:8px;color:var(--deep)}
+.card p{color:var(--muted);font-size:.95rem}
+.alt{background:#f2e9df}
+.steps{counter-reset:s}
+.step{background:#fff;border-radius:16px;padding:26px;border-top:4px solid var(--accent)}
+.step:before{counter-increment:s;content:"0" counter(s);font:800 2rem 'Playfair Display',serif;color:var(--accent)}
+article{max-width:780px;margin:0 auto 70px}
+article:last-child{margin-bottom:0}
+article img{width:100%;height:clamp(220px,42vw,400px);object-fit:cover;border-radius:18px;margin-bottom:24px;background:#e8dccd}
+article h3{font-size:1.75rem}
+article h4{margin:22px 0 6px;font-size:1.08rem}
+article p,article ul{margin-bottom:14px}
+article ul{padding-left:22px}
+.table{overflow-x:auto;background:#fff;border-radius:16px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--deep);color:#fff}
+details{max-width:780px;margin:0 auto 12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:10px;color:var(--muted)}
+.disclaimer{max-width:860px;margin:auto;background:#fff6e5;border:1px solid #e8c27a;border-radius:16px;padding:30px}
+.disclaimer p{margin-top:10px;font-size:.95rem}
+footer{background:var(--deep);color:#d9d0e8;padding:48px 0 24px;font-size:.93rem}
+footer a{color:#fff}
+footer h3{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.18);margin-top:30px;padding-top:18px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">Art<span>vora</span></a>
+    <nav aria-label="Main">
+      <a href="#forms">Art Forms</a><a href="#start">Get Started</a><a href="#blog">Articles</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <h1>Discover the Joy of Making Art</h1>
+    <p>Clear, practical guidance on painting, drawing, pottery and digital art for beginners and curious creators.</p>
+    <a class="btn" href="#blog">Read the Guides</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap head" style="margin-bottom:0">
+    <h2>Welcome to Artvora</h2>
+    <p>Artvora is an informational website about art and creative hobbies. You do not need special talent or expensive supplies to begin. Skill grows through observation, regular practice and a willingness to make imperfect work. Our guides explain the basics in simple language so you can choose a medium, gather a few materials and start creating.</p>
+  </div>
+</section>
+
+<section id="forms" class="alt">
+  <div class="wrap">
+    <div class="head"><h2>Explore Popular Art Forms</h2><p>Each medium has its own feel. Try one or two and notice which you enjoy returning to.</p></div>
+    <div class="grid">
+      <div class="card"><img src="https://images.pexels.com/photos/3922244/pexels-photo-3922244.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Colourful paint palette with brushes" loading="lazy"><div><h3>Painting</h3><p>Watercolour, acrylic and oil paints offer different drying times and textures. A great way to learn colour mixing.</p></div></div>
+      <div class="card"><img src="https://images.pexels.com/photos/1057553/pexels-photo-1057553.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Close-up of colourful paintbrushes" loading="lazy"><div><h3>Brushwork and Colour</h3><p>Brush shape, pressure and the amount of water or paint all change the mark you make.</p></div></div>
+      <div class="card"><img src="https://images.pexels.com/photos/8063876/pexels-photo-8063876.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Hands shaping a clay bowl on a pottery wheel" loading="lazy"><div><h3>Pottery</h3><p>Shape clay by hand or on a wheel. Pinch pots and coil building are friendly first projects.</p></div></div>
+      <div class="card"><img src="https://images.pexels.com/photos/5428644/pexels-photo-5428644.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Person drawing on a digital tablet" loading="lazy"><div><h3>Digital Art</h3><p>A tablet and stylus give you layers, undo and a large range of brushes in one compact setup.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div class="head"><h2>How to Get Started</h2><p>A simple path that keeps costs low and motivation high.</p></div>
+    <div class="grid steps">
+      <div class="step"><h3>Pick one medium</h3><p>Focusing on a single medium for a few weeks makes progress easier to see.</p></div>
+      <div class="step"><h3>Buy only the basics</h3><p>A small set of decent materials is usually more useful than a large low-quality kit.</p></div>
+      <div class="step"><h3>Practise in short sessions</h3><p>Fifteen to twenty minutes on most days builds a stronger habit than one rare long session.</p></div>
+      <div class="step"><h3>Review your work</h3><p>Date your pieces. Looking back after a month shows what improved and what to try next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="blog" class="alt">
+  <div class="wrap">
+    <div class="head"><h2>Articles and Guides</h2><p>In-depth reading for your creative practice.</p></div>
+
+    <article>
+      <img src="https://images.pexels.com/photos/35116639/pexels-photo-35116639/free-photo-of-vibrant-collection-of-used-artist-paint-brushes.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Used artist paintbrushes laid on canvas cloth" loading="lazy">
+      <h3>Watercolour, Acrylic or Oil: Which Paint Should You Try First?</h3>
+      <p>Choosing a first paint can feel confusing because shops offer so many options. The most useful question is not which paint is best, but how you like to work. Drying time, cleanup and cost differ from one medium to another.</p>
+      <h4>Watercolour</h4>
+      <p>Watercolour is pigment held in a water-soluble binder. It is portable and needs very little equipment: a small set of paints, two brushes, water and suitable paper. Because the paint is transparent, artists usually work from light to dark and leave the white of the paper for highlights. Paper matters a great deal. Heavier sheets, around 300 gsm, buckle less when wet.</p>
+      <h4>Acrylic</h4>
+      <p>Acrylic paint dries quickly and can be thinned with water while wet. Once dry it becomes water resistant, so you can layer new colours over old ones. It works on canvas, primed board and heavy paper. Wash brushes promptly, since dried acrylic is hard to remove.</p>
+      <h4>Oil</h4>
+      <p>Oil paint dries slowly, which gives you time to blend soft transitions and make changes. It needs more care: good ventilation, safe handling of any solvents and safe disposal of oily rags, which can heat up and catch fire if left crumpled.</p>
+      <p><strong>A practical suggestion:</strong> if you want low cost and portability, begin with watercolour. If you like bold colour and correcting mistakes by painting over them, try acrylic. Choose oil when you enjoy a slower pace.</p>
+    </article>
+
+    <article>
+      <img src="https://images.pexels.com/photos/2900935/pexels-photo-2900935.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Paintbrushes in a metal container in a sunlit studio" loading="lazy">
+      <h3>Drawing Basics: Seeing Shapes Before Details</h3>
+      <p>Drawing supports almost every visual art. Many beginners start with eyelashes or leaf veins and then find that the overall proportions are off. Working from large to small helps avoid this.</p>
+      <h4>Begin with simple forms</h4>
+      <p>Look for circles, rectangles, cylinders and triangles inside your subject. A mug is a cylinder with a curved handle. Sketch these lightly, compare heights and widths, and only then refine the outline.</p>
+      <h4>Understand values</h4>
+      <p>Value means how light or dark an area is. Pencils marked H are harder and make lighter lines, while pencils marked B are softer and darker. An HB, a 2B and a 6B are enough to start. Squint at your subject to group it into light, middle and dark areas.</p>
+      <h4>Three useful exercises</h4>
+      <ul>
+        <li>Draw the same household object from three angles.</li>
+        <li>Make a five-step shading scale from white to your darkest tone.</li>
+        <li>Try two-minute sketches to practise capturing the main gesture.</li>
+      </ul>
+    </article>
+
+    <article>
+      <img src="https://images.pexels.com/photos/6611314/pexels-photo-6611314.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Artisan shaping clay on a potter's wheel" loading="lazy">
+      <h3>Pottery for Beginners: From Soft Clay to Finished Piece</h3>
+      <p>Pottery is slow and tactile, and every stage teaches patience. You can begin with hand building at a table before trying a wheel.</p>
+      <h4>The main stages</h4>
+      <ul>
+        <li><strong>Preparing:</strong> wedge the clay to even out moisture and reduce trapped air.</li>
+        <li><strong>Forming:</strong> use pinching, coils, slabs or a wheel.</li>
+        <li><strong>Drying:</strong> let the piece dry slowly and evenly to limit cracks.</li>
+        <li><strong>Firing:</strong> a first (bisque) firing hardens the clay.</li>
+        <li><strong>Glazing:</strong> apply glaze and fire again.</li>
+      </ul>
+      <p>Air-dry clay is an option for decorative crafts at home, but it is not a substitute for fired, food-safe ceramics.</p>
+      <h4>Stay safe</h4>
+      <p>Dry clay dust can contain silica. Clean with a wet sponge or mop instead of dry sweeping, and follow the safety instructions of your studio and material supplier.</p>
+    </article>
+  </div>
+</section>
+
+<section id="materials">
+  <div class="wrap">
+    <div class="head"><h2>Starter Materials Checklist</h2><p>Simple kits you can expand later.</p></div>
+    <div class="table"><table>
+      <tr><th>Art form</th><th>Basic materials</th><th>First project</th></tr>
+      <tr><td>Drawing</td><td>HB, 2B and 6B pencils, eraser, sketchbook</td><td>Still life of a cup and fruit</td></tr>
+      <tr><td>Watercolour</td><td>Small paint set, round and flat brushes, heavy paper</td><td>Simple sky gradient</td></tr>
+      <tr><td>Acrylic</td><td>Primary colours plus white, brushes, canvas board</td><td>Abstract colour blocks</td></tr>
+      <tr><td>Pottery</td><td>Clay, wooden tools, sponge, work board</td><td>Pinch pot</td></tr>
+      <tr><td>Digital art</td><td>Tablet, stylus, drawing app</td><td>Layered leaf study</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="head"><h2>Frequently Asked Questions</h2></div>
+    <details><summary>Do I need natural talent to learn art?</summary><p>No. People learn at different speeds, but observation and drawing skills can be developed with practice.</p></details>
+    <details><summary>How often should I practise?</summary><p>Choose a schedule you can keep. A few short sessions each week is a good start.</p></details>
+    <details><summary>Are expensive supplies necessary?</summary><p>Not at the beginning. Student-grade materials are fine for learning. Upgrade the items you use most.</p></details>
+    <details><summary>Does Artvora sell products or courses?</summary><p>No. Artvora is an informational website.</p></details>
+  </div>
+</section>
+
+<section id="disclaimer">
+  <div class="wrap">
+    <div class="disclaimer">
+      <h2>Disclaimer</h2>
+      <p>The content on Artvora is provided for general information and educational purposes only. It is not professional, medical, financial or safety advice. We try to keep information accurate, but we make no guarantee that it is complete, current or free from errors.</p>
+      <p>Results from any technique or material vary from person to person. Always read product labels, follow manufacturer safety instructions and supervise children during art activities. You use the information on this website at your own risk.</p>
+      <p>Product names and trademarks belong to their respective owners. Artvora is an independent website and is not affiliated with or endorsed by Google or any art supply brand. This website may display advertisements.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div><h3>Artvora</h3><p>A simple, friendly guide to art and creativity.</p></div>
+      <div><h3>Contact</h3><p>Email: <a href="mailto:contact@yourdomain.com">contact@yourdomain.com</a></p></div>
+      <div><h3>Legal</h3><p><a href="privacy.html">Privacy Policy</a><br><a href="terms.html">Terms and Conditions</a><br><a href="#disclaimer">Disclaimer</a></p></div>
+    </div>
+    <p class="copy">&copy; 2026 Artvora. All rights reserved. Photos from <a href="https://www.pexels.com" rel="noopener" target="_blank">Pexels</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
